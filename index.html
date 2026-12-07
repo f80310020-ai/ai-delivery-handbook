@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Delivery Handbook</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <link rel="stylesheet" href="./lib/vue.css">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+    .markdown-section { max-width: 880px; }
+    .markdown-section table { display: table; width: 100%; }
+    .markdown-section pre { background: #f6f8fa; }
+    .markdown-section h2 { border-bottom: 1px solid #eaecef; padding-bottom: .3em; }
+  </style>
+</head>
+<body>
+
+<div id="app">正在加载…</div>
+
+<script>
+  var BASE = (function () {
+    var p = location.pathname.replace(/index\.html$/, '').replace(/\/$/, '');
+    return p + '/docs';
+  })();
+
+  window.$docsify = {
+    name: 'AI Delivery Handbook',
+    repo: 'https://github.com/f80310020-ai/ai-delivery-handbook',
+    basePath: BASE,
+    loadSidebar: true,
+    subMaxLevel: 2,
+    auto2top: true,
+    message: 'AI 应用的工程实现手册 —— 检索 · 生成 · 编排 · 约束 · 验收',
+
+    search: {
+      placeholder: '搜索',
+      noData: '没有找到相关内容',
+      paths: 'auto',
+      depth: 3
+    },
+
+    copyCode: {
+      buttonText: '复制',
+      successText: '已复制'
+    },
+
+    pagination: {
+      previousText: '上一章',
+      nextText: '下一章',
+      crossChapter: true
+    },
+
+    alias: {
+      '/': '/index.md',
+      '/00-preface/': '/00-preface/index.md',
+      '/01-basics/': '/01-basics/index.md',
+      '/02-retrieval/': '/02-retrieval/index.md',
+      '/03-generation/': '/03-generation/index.md',
+      '/04-orchestration/': '/04-orchestration/index.md',
+      '/05-safety/': '/05-safety/index.md',
+      '/06-delivery/': '/06-delivery/index.md'
+    }
+  }
+</script>
+
+<script src="./lib/docsify.min.js"></script>
+<script src="./lib/search.min.js"></script>
+<script src="./lib/copy-code.min.js"></script>
+<script src="./lib/pagination.min.js"></script>
+
+</body>
+</html>

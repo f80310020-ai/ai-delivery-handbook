@@ -3,7 +3,7 @@ import mathjax3 from 'markdown-it-mathjax3'
 
 export default defineConfig({
   title: 'AI Delivery Handbook',
-  titleTemplate: '模型之外的那一半',
+  titleTemplate: ':title · AI Delivery Handbook',
   description: 'The engineering half of AI — retrieval, multimodal generation, orchestration, guardrails, evaluation. Every chapter ships with a runnable lab.',
 
   lang: 'zh-CN',
