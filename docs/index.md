@@ -1,3 +1,5 @@
+<img src="./logo.png" width="76" alt="ADH" style="display:block;margin:4px 0 18px">
+
 # AI Delivery Handbook
 
 **ADH · AI 落地手册**
