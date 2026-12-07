@@ -11,6 +11,9 @@
     .markdown-section table { display: table; width: 100%; }
     .markdown-section pre { background: #f6f8fa; }
     .markdown-section h2 { border-bottom: 1px solid #eaecef; padding-bottom: .3em; }
+    .sidebar-nav li.folder:not(.open) > ul { display: none; }
+    .sidebar-nav > ul > li { margin: 2px 0; }
+    .sidebar-nav li.folder > a { font-weight: 600; }
   </style>
 </head>
 <body>
@@ -30,6 +33,7 @@
     loadSidebar: true,
     subMaxLevel: 2,
     auto2top: true,
+    sidebarDisplayLevel: 1,
     message: 'AI 应用的工程实现手册 —— 检索 · 生成 · 编排 · 约束 · 验收',
 
     search: {
@@ -64,6 +68,7 @@
 </script>
 
 <script src="./lib/docsify.min.js"></script>
+<script src="./lib/sidebar-collapse.min.js"></script>
 <script src="./lib/search.min.js"></script>
 <script src="./lib/copy-code.min.js"></script>
 <script src="./lib/pagination.min.js"></script>
