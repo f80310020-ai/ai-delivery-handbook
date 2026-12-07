@@ -18,6 +18,33 @@
     .sidebar-nav li.folder:not(.open) > ul { display: none; }
     .sidebar-nav > ul > li { margin: 2px 0; }
     .sidebar-nav li.folder > a { font-weight: 600; }
+
+    /* 侧栏：隐藏 docsify 默认站名，改用自有横排品牌块 */
+    .app-name { display: none !important; }
+    .github-corner { display: none !important; }
+    .sidebar-nav { padding-top: 0 !important; }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      padding: 0 6px 12px; margin-bottom: 4px;
+      border-bottom: 1px solid #eef1f5;
+    }
+    .brand img { width: 38px; height: 38px; flex: 0 0 38px; border-radius: 9px; }
+    .brand-txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+    .brand-txt strong { font-size: 13px; font-weight: 600; color: #0f172a; line-height: 1.25; letter-spacing: .2px; }
+    .brand-txt small { font-size: 11px; color: #7c8798; line-height: 1.2; }
+
+    /* 首页：logo 与标题横排 */
+    .hero { display: flex; align-items: center; gap: 22px; margin: 6px 0 30px; }
+    .hero img { width: 84px; height: 84px; flex: 0 0 84px; border-radius: 18px; }
+    .hero-txt { min-width: 0; }
+    .hero-txt h1 { margin: 0; padding: 0; border: 0; font-size: 2.15rem; line-height: 1.15; letter-spacing: -.4px; }
+    .hero-txt .sub { margin: 8px 0 0; font-size: .95rem; color: #6b7280; }
+    @media (min-width: 768px) { .sidebar-toggle { display: none !important; } }
+    @media (max-width: 600px) {
+      .hero { gap: 14px; }
+      .hero img { width: 58px; height: 58px; flex-basis: 58px; border-radius: 13px; }
+      .hero-txt h1 { font-size: 1.5rem; }
+    }
   </style>
 </head>
 <body>

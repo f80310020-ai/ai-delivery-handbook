@@ -1,8 +1,4 @@
-<img src="./logo.png" width="76" alt="ADH" style="display:block;margin:4px 0 18px">
-
-# AI Delivery Handbook
-
-**ADH · AI 落地手册**
+<div class="hero"><img src="./logo.png" alt="ADH"><div class="hero-txt"><h1>AI Delivery Handbook</h1><p class="sub">ADH · AI 落地手册</p></div></div>
 
 > 讲模型之外那一半：检索、生成、编排、安全、验收。每一章都给参数、给失效条件、给能跑出数字的代码。
 
