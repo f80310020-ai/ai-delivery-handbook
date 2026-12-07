@@ -1,6 +1,6 @@
 <div class="hero"><img src="./logo.png" alt="ADH"><div class="hero-txt"><h1>AI Delivery Handbook</h1><p class="sub">ADH · AI 实战操作手册</p></div></div>
 
-> 讲模型之外那一半：检索、生成、编排、安全、验收。每一章都给参数、给失效条件、给能跑出数字的代码。
+> AI 答错，很少是因为模型不够强，而是没人知道该先查哪一层。这本书把那一层一层摊开：每一层坏了是什么症状、哪个数字能测出来、改对之后哪个指标该变好。
 
 ## 一次很难看的故障
 
