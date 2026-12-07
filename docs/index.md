@@ -1,4 +1,4 @@
-<div class="hero"><img src="./logo.png" alt="ADH"><div class="hero-txt"><h1>AI Delivery Handbook</h1><p class="sub">ADH · AI 落地手册</p></div></div>
+<div class="hero"><img src="./logo.png" alt="ADH"><div class="hero-txt"><h1>AI Delivery Handbook</h1><p class="sub">ADH · AI 实战操作手册</p></div></div>
 
 > 讲模型之外那一半：检索、生成、编排、安全、验收。每一章都给参数、给失效条件、给能跑出数字的代码。
 
@@ -26,7 +26,7 @@
 
 模型选得好，切分错一行，上线就是错的；反过来，模型一般，切分管用、检索够准，用户照样能用。决定项目生死的，往往是后半段那些没人愿意写的活。
 
-于是我们把内部那套排查流程整理成文档：从数据进来，到答案出去，中间每一层该看什么、坏了是什么症状、怎么验证。文档越写越长，就有了名字——**AI Delivery Handbook**，AI 落地手册。
+于是我们把内部那套排查流程整理成文档：从数据进来，到答案出去，中间每一层该看什么、坏了是什么症状、怎么验证。文档越写越长，就有了名字——**AI Delivery Handbook**，一本 AI 实战操作手册。
 
 "Delivery" 是故意的。它不指模型能力，指的是把模型交到用户手里之前的那一整段：怎么切、怎么检、怎么编排、怎么拦、怎么验。
 

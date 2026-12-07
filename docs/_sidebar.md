@@ -1,4 +1,4 @@
-<div class="brand"><img src="./logo.png" alt="ADH"><div class="brand-txt"><strong>AI Delivery Handbook</strong><small>ADH · AI 落地手册</small></div></div>
+<div class="brand"><img src="./logo.png" alt="ADH"><div class="brand-txt"><strong>AI Delivery Handbook</strong><small>ADH · AI 实战操作手册</small></div></div>
 
 - [首页](/#/)
 - [前言](/#/00-preface/index)
